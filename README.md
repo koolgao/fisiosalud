@@ -8,6 +8,10 @@ App de citas para clínicas de fisioterapia (Android + web).
 - Código QR para compartir la app: Android descarga el APK, iPhone abre la web de citas.
 - Aviso de nuevas versiones dentro de la app.
 
+## Licencia
+
+App de uso **bajo licencia**: cada clínica necesita su licencia para usarla. Pídela en el Discord oficial.
+
 ## Descargar
 
 APK en [Releases](../../releases/latest). También en https://koolapks.com y en https://fisiosalud.aplicacion1.workers.dev (demo web).
